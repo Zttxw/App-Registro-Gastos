@@ -1,0 +1,15 @@
+﻿Analyzing proyecto_ds...                                        
+
+   info - The file name 'AdminPantalla.dart' isn't a lower_case_with_underscores identifier - lib\Pantallas\AdminPantalla.dart:1:1 - file_names
+
+flutter : 1 issue found. (ran in 2.3s)
+En línea: 1 Carácter: 1
++ flutter analyze 2>&1 | Out-File -FilePath 
+analyze_output2.txt -Encodi ...
++ ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: 
+(1 is    sue found. (ran in 2.3s):String) 
+[], RemoteEx    ception
+    + FullyQualifiedErrorId : 
+NativeCommandError
+ 
